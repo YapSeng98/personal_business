@@ -65,7 +65,9 @@ The **left sidebar** is your main menu:
 | **My Goals** | Targets you’re working toward |
 | **Products** | Product catalog & pricing reference |
 
-On a **phone**, tap the **☰ menu** icon in the top-left to open the sidebar.
+On a **phone**, a tab bar along the bottom of the screen holds **Home**,
+**Activities**, **Customers**, **Partners** and **Goals**. For Purchases, Products
+and Sign out, tap the **☰ menu** icon in the top-left to open the full sidebar.
 **Sign out** is at the bottom of the sidebar.
 
 ---
@@ -172,6 +174,10 @@ time and title of each activity (all-day events show no time). Colors match the 
 - **Move between months** with the **‹ ›** arrows; **Today** jumps back to the current month.
 - **Click a day** to see everything scheduled on it in the panel on the right.
 - **Click an event chip** to open that activity’s full details.
+
+On a **phone** the days are too narrow for chips, so each day shows small
+**coloured dots**, one per activity, in its category's colour. Tap a day and its
+agenda, with every detail, scrolls into view below.
 
 ### Create an activity
 Click **New Activity** and fill in:
